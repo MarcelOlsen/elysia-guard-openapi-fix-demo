@@ -1,0 +1,18 @@
+{
+  "name": "elysia-guard-openapi-fix-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reproduction case demonstrating the fix for guard() schemas in OpenAPI",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "test:before": "bun run src/test-before-fix.ts",
+    "test:after": "bun run src/test-after-fix.ts"
+  },
+  "dependencies": {
+    "elysia": "file:../elysia",
+    "@elysiajs/openapi": "file:../elysia-openapi"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
